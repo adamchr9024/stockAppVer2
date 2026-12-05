@@ -49,7 +49,7 @@ export class SpreadshtComponent implements OnInit, AfterViewInit {
           console.error("spreadsheet fetch error: ", err?.message);
           this.waiting = "error message:  " + err?.message;
         },
-        complete: () => { console.log("complete called in spreadsheet "); }
+        complete: () => { console.log("complete called in spreadsheet"); }
       })
   }
   ngOnDestroy(): void {

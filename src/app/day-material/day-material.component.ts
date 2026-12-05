@@ -50,7 +50,7 @@ export class DayMaterialComponent implements OnInit, AfterViewInit, OnDestroy {
     'percentage'
   ];
   securityFiles: string[] = ["Stocks.json", "morehyetfs.json", "recenthyetfs.json", "new_watchlist.json", "growth_global.json", "dividendarist.json",
-    "dividendetf.json", "allenergy.json", "chatgpt.json", "smtchatg.json", "realwatchlist.json", "allgits.json", "empower.json"]
+    "dividendetf.json", "allenergy.json", "chatgpt.json", "smtchatg.json", "realwatchlist.json", "allgits.json", "empower.json", "bondfund.json"];
   thefileOutput: string = "Stocks.json";
 
   @ViewChild(MatSort) sort!: MatSort;
@@ -59,7 +59,7 @@ export class DayMaterialComponent implements OnInit, AfterViewInit, OnDestroy {
     this.tableDataSource = new MatTableDataSource(this.dayChangeData);
     this.preinitial(this.securityFiles[0]); //make Stocks.json my default file
   }
-  waiting: string = "ready to fetch"
+  waiting: string = "ready to fetch";
   //signalsService = inject(SignalswatchlistService);
   ngOnDestroy(): void {
     if (this.constructorSubscription) {
