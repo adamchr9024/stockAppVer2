@@ -126,6 +126,9 @@ export class Security {
       get tenPctGnPrice() {
             return ((this.totalcost * 1.1 - (this.selltotal + this.actual_dividend)) / this.quantity).toFixed(2);
       }
+      get yahooTicker() {
+            return `https://finance.yahoo.com/quote/${this.ticker}/`
+      }
       static getTotalMarketValue(arr: Security[]): number {
             let sum = 0;
             arr.forEach((sec) => {

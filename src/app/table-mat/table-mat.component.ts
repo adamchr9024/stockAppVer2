@@ -31,7 +31,7 @@ export class TableMatComponent implements OnInit, AfterViewInit, OnDestroy {
   stocksArray: Array<Security> = [new Security("aapl", 3, 5.67, 5.61, Category.Stock, "4-5.9")]
   tableDataSource: MatTableDataSource<Security>;
   //Table columns will be displayed in the same order of values in the array
-  colToDisplay: string[] = ['ticker', 'totalcost', 'quantity', "marketvalue", "unitcost", "costbasis", 'getDivGain', 'getYahooPrice', 'fiftytwowkrng', 'percentage', 'effectivePercentage', 'dividendYield', 'glwdiv', 'selltotalval'];
+  colToDisplay: string[] = ['ticker', 'totalcost', 'quantity', "marketvalue", "unitcost", "costbasis", 'getDivGain', 'getYahooPrice', 'fiftytwowkrng', 'percentage', 'effectivePercentage', 'dividendYield', 'glwdiv', 'selltotalval', 'yahooTicker'];
   @ViewChild(MatSort) sort!: MatSort;
   constructor(private utilRapidGets: RapidApiGets, private utilSignalGet: SignalServiceGets) {
     this.tableDataSource = new MatTableDataSource(this.stocksArray);

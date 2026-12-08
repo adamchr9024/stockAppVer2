@@ -79,6 +79,14 @@
                         <mat-header-cell *cdkHeaderCellDef mat-sort-header>Sell Total</mat-header-cell>
                         <mat-cell *cdkCellDef="let row"> {{row.selltotalval}} </mat-cell>
                   </ng-container>
+                  <ng-container cdkColumnDef="yahooTicker">
+                        <mat-header-cell *cdkHeaderCellDef mat-sort-header>Yahoo Data </mat-header-cell>
+                        <mat-cell *cdkCellDef="let row">
+                              <a href={{row.yahooTicker}} target="_blank">
+                                    Yahoo</a>
+
+                        </mat-cell>
+                  </ng-container>
 
                   <mat-header-row *cdkHeaderRowDef="colToDisplay"></mat-header-row>
                   <mat-row *cdkRowDef="let row; columns: colToDisplay"></mat-row>
